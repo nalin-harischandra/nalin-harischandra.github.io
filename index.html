@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dr. Nalin Harischandra | Bio-inspired Robotics &amp; Machine Learning, University of Peradeniya</title>
+<meta name="claude:search" content="Personal academic portfolio of Dr. Nalin Harischandra, a Senior Lecturer in Electrical and Electronic Engineering at the University of Peradeniya, Sri Lanka. Visitors read his research on bio-inspired robotics, neural control and air-quality machine learning, browse projects, a career timeline, awards and contact details. Mobile-first, light and dark themes. Similar to a researcher homepage or academic CV site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Dr. Nalin Harischandra, Senior Lecturer at the University of Peradeniya. Bio-inspired robotics, computational neuroscience, machine learning and biomedical engineering.">
+<meta name="author" content="Nalin Harischandra">
+<meta name="theme-color" content="#0B5C5E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dr. Nalin Harischandra | Bio-inspired Robotics &amp; Machine Learning">
+<meta property="og:description" content="Senior Lecturer in Electrical and Electronic Engineering, University of Peradeniya, Sri Lanka.">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://example.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;family=Public+Sans:wght@400;500;600&amp;display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Nalin Harischandra","jobTitle":"Senior Lecturer","affiliation":{"@type":"CollegeOrUniversity","name":"University of Peradeniya"},"email":"mailto:nalin@ee.pdn.ac.lk","sameAs":["https://www.linkedin.com/in/nalinharischandra"]}
+</script>
+<style>
+:root{
+  --bg:#F4F7F6;--surface:#FFFFFF;--ink:#14242B;--muted:#46585F;--line:#D5DEDC;
+  --teal:#0B5C5E;--on-teal:#FFFFFF;--amber:#8A4B00;--amber-bg:#FBEBD0;--tint:#E3EFEE;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B181D;--surface:#12252B;--ink:#E8F0EE;--muted:#A9BBB8;--line:#25393F;
+    --teal:#6CCFC8;--on-teal:#062022;--amber:#F0B65C;--amber-bg:#3A2A10;--tint:#16303A;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B181D;--surface:#12252B;--ink:#E8F0EE;--muted:#A9BBB8;--line:#25393F;
+  --teal:#6CCFC8;--on-teal:#062022;--amber:#F0B65C;--amber-bg:#3A2A10;--tint:#16303A;color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{height:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem);-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--sans);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+img,svg{max-width:100%}
+a{color:var(--teal);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--teal);color:var(--on-teal);padding:.75rem 1rem;border-radius:8px;z-index:30}
+.skip:focus{top:calc(env(safe-area-inset-top,0px) + .5rem)}
+.wrap{width:100%;max-width:70rem;margin-inline:auto;padding-inline:max(1.25rem,env(safe-area-inset-left,0px))}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(2.3rem,9vw,4.4rem)}
+h2{font-size:clamp(1.8rem,5.5vw,2.7rem);margin-bottom:1rem}
+h3{font-size:1.3rem}
+p{margin:0 0 1rem;max-width:62ch}
+section{padding-block:clamp(3.5rem,9vw,6rem)}
+.lead{font-size:1.15rem;color:var(--muted)}
+
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:3.5rem;gap:.5rem}
+.brand{font:600 1.15rem var(--serif);color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.tools{display:flex;gap:.25rem}
+.btn-icon{width:44px;height:44px;display:inline-grid;place-items:center;background:transparent;border:1px solid var(--line);border-radius:10px;color:var(--ink);cursor:pointer;font:inherit}
+.btn-icon:hover{background:var(--tint)}
+nav ul{list-style:none;margin:0;padding:0}
+#menu{display:none;border-top:1px solid var(--line);padding-block:.5rem}
+#menu.open{display:block}
+#menu a{display:flex;align-items:center;min-height:48px;padding-inline:.25rem;color:var(--ink);text-decoration:none;font-weight:500;border-bottom:1px solid var(--line)}
+#menu li:last-child a{border-bottom:0}
+#menu a:hover{color:var(--teal)}
+@media (min-width:1020px){
+  .menu-btn{display:none}
+  .bar{flex-wrap:nowrap}
+  nav{order:2;margin-left:auto}
+  .tools{order:3}
+  #menu,#menu.open{display:block;border:0;padding:0}
+  #menu ul{display:flex;gap:.25rem}
+  #menu a{border:0;padding-inline:.65rem;border-radius:8px}
+  #menu a:hover{background:var(--tint)}
+}
+
+/* hero */
+.hero{padding-top:clamp(2.5rem,8vw,5rem);padding-bottom:0;overflow:hidden}
+.hero p.lead{margin-top:1.25rem}
+.cred{color:var(--muted);font-size:.95rem;margin-bottom:1rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 1.4rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--teal);transition:background .15s,transform .15s}
+.btn-primary{background:var(--teal);color:var(--on-teal)}
+.btn-primary:hover{transform:translateY(-1px)}
+.btn-ghost{color:var(--teal);background:transparent}
+.btn-ghost:hover{background:var(--tint)}
+.rhythm{display:block;width:100%;height:auto;margin-top:2.5rem}
+.rhythm path{fill:none;stroke-linecap:round;stroke-width:2.5;animation:drift 12s linear infinite}
+.rhythm .t1{stroke:var(--teal)}
+.rhythm .t2{stroke:var(--amber);animation-delay:-3s}
+.rhythm .t3{stroke:var(--teal);opacity:.55;animation-delay:-6s}
+.rhythm .t4{stroke:var(--amber);opacity:.55;animation-delay:-9s}
+@keyframes drift{to{transform:translateX(-300px)}}
+@media (prefers-reduced-motion:reduce){.rhythm path{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+
+/* about */
+.about-grid{display:grid;gap:2rem}
+.quote{border-left:4px solid var(--amber);padding:.25rem 0 .25rem 1.1rem;font:500 1.15rem/1.5 var(--serif);color:var(--ink);margin:0}
+.quote cite{display:block;font:400 .9rem var(--sans);color:var(--muted);margin-top:.5rem}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+.facts strong{display:block;font-family:var(--serif);font-size:1.15rem}
+.facts span{color:var(--muted);font-size:.95rem}
+@media (min-width:860px){.about-grid{grid-template-columns:1.3fr 1fr;gap:3.5rem}}
+
+/* projects */
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+.grid{display:grid;gap:1.1rem;margin-top:2rem}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:1.4rem;display:flex;flex-direction:column;gap:.6rem}
+.card.feature{border-color:var(--teal);border-width:2px}
+.card .when{color:var(--muted);font-size:.9rem;margin:0}
+.card p{margin:0;font-size:.98rem}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;margin:auto 0 0;padding:.5rem 0 0}
+.tags li{background:var(--amber-bg);color:var(--amber);font-size:.82rem;font-weight:600;padding:.2rem .65rem;border-radius:999px}
+.card a.more{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media (min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.card.feature{grid-column:span 2}}
+
+/* timeline */
+.timeline{list-style:none;margin:2rem 0 0;padding:0 0 0 1.25rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.75rem 1.1rem}
+.timeline li::before{content:"";position:absolute;left:calc(-1.25rem - 7px);top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px var(--bg)}
+.timeline time{font-weight:600;color:var(--amber);font-size:.95rem}
+.timeline h3{font-size:1.2rem;margin:.1rem 0 .25rem}
+.timeline p{margin:0;color:var(--muted);font-size:.97rem}
+.two{display:grid;gap:2.5rem}
+@media (min-width:860px){.two{grid-template-columns:1.1fr 1fr;gap:4rem}}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin:1.25rem 0 0;padding:0}
+.chips li{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;font-size:.95rem;font-weight:500}
+.awards{list-style:none;margin:1.25rem 0 0;padding:0;display:grid;gap:.75rem}
+.awards li{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:10px;padding:.8rem 1rem;font-size:.97rem}
+.awards b{font-family:var(--serif);font-size:1.05rem}
+
+/* contact */
+.contact-grid{display:grid;gap:2rem;margin-top:1.5rem}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:.25rem}
+.contact-list a{display:flex;align-items:center;min-height:48px;font-weight:500}
+address{font-style:normal;color:var(--muted);margin-top:1rem}
+form{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.4rem;display:grid;gap:1rem}
+label{display:grid;gap:.35rem;font-weight:600;font-size:.95rem}
+input,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--muted);border-radius:10px;padding:.75rem .9rem;min-height:48px;width:100%}
+textarea{min-height:8rem;resize:vertical}
+button.btn{cursor:pointer;font:inherit;font-weight:600}
+.status{min-height:1.5rem;margin:0;color:var(--muted);font-size:.95rem}
+@media (min-width:860px){.contact-grid{grid-template-columns:1fr 1.2fr;gap:3.5rem}}
+/* publications + teaching */
+.pubs{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:0}
+.pub{display:grid;gap:.25rem;padding:1.1rem 0;border-top:1px solid var(--line)}
+.pub:last-child{border-bottom:1px solid var(--line)}
+.pub .yr{font-weight:600;color:var(--amber)}
+.pub .t{font:600 1.1rem/1.35 var(--serif);margin:0}
+.pub .au,.pub .v{margin:0;font-size:.95rem;color:var(--muted)}
+.pub .au b{color:var(--ink)}
+.pub .v i{color:var(--ink)}
+.pub .badge{display:inline-block;background:var(--amber-bg);color:var(--amber);font-size:.8rem;font-weight:600;padding:.1rem .55rem;border-radius:999px;margin-left:.4rem}
+@media (min-width:700px){.pub{grid-template-columns:5rem 1fr;gap:1rem}}
+.more-link{display:inline-flex;align-items:center;min-height:48px;font-weight:600;margin-top:1rem}
+.teach{display:grid;gap:1.1rem;margin-top:2rem}
+.teach .card h3{font-size:1.2rem}
+.teach ul{margin:0;padding-left:1.1rem;font-size:.97rem}
+.teach li{margin-bottom:.35rem}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:600}
+details ul{padding-bottom:.75rem}
+@media (min-width:760px){.teach{grid-template-columns:repeat(2,1fr)}.teach .wide{grid-column:span 2}}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem}
+.filters button{min-height:44px;padding:0 1rem;border-radius:999px;border:1.5px solid var(--teal);background:transparent;color:var(--teal);font:600 .95rem var(--sans);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--teal);color:var(--on-teal)}
+.pub .t a{color:var(--ink)}
+.pub .t a:hover{color:var(--teal)}
+#recordList details{border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-bottom:.75rem;padding:0 1.1rem}
+#recordList summary{font:600 1.1rem var(--serif)}
+#recordList summary span{font:400 .9rem var(--sans);color:var(--muted);margin-left:.5rem}
+#recordList ul{list-style:none;margin:0;padding:0 0 1rem}
+#recordList li{padding:.55rem 0;border-top:1px solid var(--line);font-size:.96rem}
+#recordList li:first-child{border-top:0}
+#recordList li small{display:block;color:var(--muted);font-size:.88rem}
+#recordList b{color:var(--amber)}
+footer{border-top:1px solid var(--line);padding-block:2rem;color:var(--muted);font-size:.92rem}
+
+/* ===== visual polish ===== */
+:root{--shadow:color-mix(in srgb,var(--ink) 30%,transparent)}
+header{background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px)}
+.progress{position:absolute;left:0;right:0;bottom:-1px;height:3px;pointer-events:none}
+.progress i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--teal),var(--amber));transform:scaleX(0);transform-origin:0 50%}
+.brand::before{content:"";width:.8rem;height:.8rem;border-radius:50%;margin-right:.6rem;background:conic-gradient(from 200deg,var(--teal),var(--amber),var(--teal))}
+#menu a[aria-current="true"]{color:var(--teal)}
+@media (min-width:1020px){#menu a[aria-current="true"]{background:var(--tint)}}
+h2{font-size:clamp(2rem,6vw,3.1rem)}
+h2::after{content:"";display:block;width:3.2rem;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--teal),var(--amber));margin-top:.7rem}
+.alt{background:linear-gradient(180deg,var(--surface),color-mix(in srgb,var(--surface) 55%,var(--bg)))}
+
+/* hero */
+.hero{position:relative;padding-top:clamp(2rem,6vw,4.5rem);padding-bottom:clamp(2.5rem,6vw,4rem)}
+.hero-bg{position:absolute;inset:0;z-index:0;background:
+  radial-gradient(46rem 26rem at 88% -8%,color-mix(in srgb,var(--teal) 22%,transparent),transparent 70%),
+  radial-gradient(34rem 22rem at -8% 30%,color-mix(in srgb,var(--amber) 16%,transparent),transparent 70%)}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;gap:1.75rem;align-items:center}
+.portrait{width:8.5rem;aspect-ratio:1;border-radius:50%;padding:5px;display:grid;background:conic-gradient(from 210deg,var(--teal),var(--amber),var(--teal));box-shadow:0 18px 40px -18px var(--shadow)}
+.portrait span,.portrait img{object-position:center 20%;width:100%;height:100%;border-radius:50%;object-fit:cover;background:var(--surface);display:grid;place-items:center;font:600 3rem var(--serif);color:var(--teal);letter-spacing:.02em}
+h1{font-size:clamp(2.6rem,10.5vw,5.3rem);letter-spacing:-.025em;line-height:1.04;max-width:15ch}
+.hero .lead{font-size:clamp(1.05rem,2.6vw,1.3rem);max-width:46ch}
+.cred{font-weight:500;letter-spacing:.01em}
+.btn{min-height:52px;padding:0 1.7rem}
+.btn-primary{background:linear-gradient(135deg,var(--teal),color-mix(in srgb,var(--teal) 62%,#35b3a8));box-shadow:0 10px 24px -12px var(--teal);border-color:transparent}
+.btn-primary:hover{box-shadow:0 14px 28px -12px var(--teal)}
+.rhythm{margin-top:2.25rem;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.rhythm path{stroke-width:3}
+.stats{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -26px var(--shadow)}
+.stats li{background:var(--surface);padding:1.1rem 1.2rem}
+.stats strong{display:block;font:600 2.4rem/1 var(--serif);color:var(--teal)}
+.stats span{color:var(--muted);font-size:.93rem}
+@media (min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:880px){
+  .hero-grid{grid-template-columns:1.5fr 1fr;gap:3rem}
+  .portrait{order:2;width:min(100%,21rem);justify-self:center;padding:7px}
+  .portrait span,.portrait img{font-size:6rem}
+}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero-text>*{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.hero-text>:nth-child(2){animation-delay:.08s}.hero-text>:nth-child(3){animation-delay:.16s}.hero-text>:nth-child(4){animation-delay:.24s}
+.portrait{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){.hero-text>*,.portrait{animation:none}.card{transition:none}.progress i{transition:none}}
+
+/* cards and lists */
+.card{position:relative;overflow:hidden;background:var(--surface);padding-top:1.7rem;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--teal),var(--amber))}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 34px -20px var(--shadow);border-color:var(--teal)}
+.card.feature{background:linear-gradient(155deg,var(--tint),var(--surface) 65%)}
+.card h3{font-size:1.35rem}
+.tags li{background:var(--tint);color:var(--teal)}
+.facts li{border-left:4px solid var(--teal);border-radius:12px}
+.facts li:nth-child(2){border-left-color:var(--amber)}
+.facts strong{font-size:1.25rem}
+.quote{font-size:1.3rem;border-image:linear-gradient(var(--teal),var(--amber)) 1;border-left-width:4px}
+.timeline{border-left:2px solid transparent;border-image:linear-gradient(var(--teal),var(--amber),transparent) 1}
+.timeline li::before{width:14px;height:14px;left:calc(-1.25rem - 8px);box-shadow:0 0 0 5px var(--tint)}
+.chips li{transition:background .15s,color .15s,border-color .15s}
+.chips li:hover{background:var(--teal);color:var(--on-teal);border-color:var(--teal)}
+.awards li{border-left:4px solid var(--amber);transition:transform .15s}
+.awards li:hover{transform:translateX(4px)}
+.pub{transition:background .15s;padding-inline:.5rem;border-radius:10px}
+.pub:hover{background:var(--tint)}
+.pub .yr{font:600 1.2rem var(--serif)}
+#recordList details{transition:border-color .15s}
+#recordList details[open]{border-color:var(--teal)}
+summary{list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;font:600 1.4rem var(--sans);color:var(--teal)}
+details[open]>summary::after{content:"\2212"}
+input:focus,textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 4px color-mix(in srgb,var(--teal) 25%,transparent)}
+form{box-shadow:0 18px 40px -28px var(--shadow)}
+.contact-list a{font-size:1.1rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;justify-content:space-between;align-items:center}
+.totop{font-weight:600}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header>
+  <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Nalin Harischandra, home">Nalin Harischandra</a>
+    <nav aria-label="Primary" id="nav">
+      <ul id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#recognition">Recognition</a></li>
+        <li><a href="#record">Full record</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <button class="btn-icon" id="theme" type="button" aria-label="Switch to dark theme" aria-pressed="false"><span aria-hidden="true" id="themeIcon">☾</span></button>
+      <button class="btn-icon menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span aria-hidden="true" id="menuIcon">☰</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="portrait"><img src="data:image/jpeg;base64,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" width="560" height="560" alt="Portrait of Dr. Nalin Harischandra" fetchpriority="high"></div>
+    <div class="hero-text">
+      <p class="cred">Ph.D., Tech.Lic · B.Sc.Eng (Hons) · SMIEEE · AMIE(SL)</p>
+      <h1>Teaching machines to move the way animals do.</h1>
+      <p class="lead">I’m a Senior Lecturer at the University of Peradeniya, Sri Lanka. My research links neuroscience, robotics and machine learning, from walking robots to low-cost air-quality sensing.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#research">See my research</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <svg class="rhythm" viewBox="0 0 600 160" role="img" aria-label="Four phase-shifted oscillating waves, like the rhythmic signals that drive animal walking">
+      <path class="t1" d="M0 50 c50 -45 100 -45 150 0 s100 45 150 0 s100 -45 150 0 s100 45 150 0 s100 -45 150 0 s100 45 150 0 s100 -45 150 0"/>
+      <path class="t2" d="M0 70 c50 -45 100 -45 150 0 s100 45 150 0 s100 -45 150 0 s100 45 150 0 s100 -45 150 0 s100 45 150 0 s100 -45 150 0"/>
+      <path class="t3" d="M0 100 c50 -45 100 -45 150 0 s100 45 150 0 s100 -45 150 0 s100 45 150 0 s100 -45 150 0 s100 45 150 0 s100 -45 150 0"/>
+      <path class="t4" d="M0 120 c50 -45 100 -45 150 0 s100 45 150 0 s100 -45 150 0 s100 45 150 0 s100 -45 150 0 s100 45 150 0 s100 -45 150 0"/>
+    </svg>
+    <ul class="stats" aria-label="At a glance">
+      <li><strong>46</strong><span>publications</span></li>
+      <li><strong>11</strong><span>funded projects</span></li>
+      <li><strong>12</strong><span>research collaborators</span></li>
+      <li><strong>3</strong><span>EU-funded programmes</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap about-grid">
+    <div>
+      <h2>About</h2>
+      <p class="lead">I study how nervous systems control movement, then build algorithms that give robots the same grace.</p>
+      <p>After a B.Sc.Eng at Peradeniya, I earned my Ph.D. in Computer Science at KTH Royal Institute of Technology in Stockholm, simulating the neural control of walking in cats and salamanders. I then spent five years as a postdoctoral researcher at Bielefeld University in Germany, working on active touch sensing for the EU project EMICAB.</p>
+      <p>Today I lead robotics, control and automation work in the Department of Electrical and Electronic Engineering, supervise postgraduate research, and help organise IEEE events in Sri Lanka’s Central Province.</p>
+      <blockquote class="quote">“Nothing ever exists entirely alone; everything is in relation to everything else.”<cite>Gautama Buddha</cite></blockquote>
+    </div>
+    <ul class="facts" aria-label="Quick facts">
+      <li><strong>Senior Lecturer, 2016 to now</strong><span>University of Peradeniya, Sri Lanka</span></li>
+      <li><strong>Ph.D., Computer Science</strong><span>KTH Royal Institute of Technology, 2011</span></li>
+      <li><strong>Chair, IEEE Central Region Subsection</strong><span>IEEE Sri Lanka Section, 2025/26</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <h2>Research and projects</h2>
+    <p class="lead">Bio-robotics, biomedical engineering and computational neuroscience, applied to problems that matter locally.</p>
+    <div class="grid">
+      <article class="card feature">
+        <p class="when">2021 to 2024 · Duke University partnership</p>
+        <h3>Low-cost air-quality sensing for South Asia</h3>
+        <p>Part of a multi-country team building PM2.5 sensor networks that feed policy decisions. My focus: deep-learning forecasts that combine sensor, weather and satellite data.</p>
+        <ul class="tags"><li>Deep learning</li><li>Satellite imagery</li><li>Sensor networks</li></ul>
+        <a class="more" href="https://scholars.duke.edu/display/gra279196" rel="noopener">Project page</a>
+      </article>
+      <article class="card">
+        <p class="when">2019 to 2022 · IEEE RAS-SIGHT, NVIDIA</p>
+        <h3>Elephant–train collision prevention</h3>
+        <p>A vision-based early-warning system to reduce deadly encounters between wild elephants and trains.</p>
+        <ul class="tags"><li>Computer vision</li><li>Humanitarian tech</li></ul>
+      </article>
+      <article class="card">
+        <p class="when">2022 to 2024</p>
+        <h3>Digital twins of ancient stupas</h3>
+        <p>Digital models of historic structures to study defects and plan remedial measures. Collaboration with Civil Engineering.</p>
+        <ul class="tags"><li>Digital twins</li><li>Heritage</li></ul>
+      </article>
+      <article class="card">
+        <p class="when">2008 to 2011 · EU FP7 LAMPETRA</p>
+        <h3>Neuromechanical simulation of locomotion</h3>
+        <p>Computer models of the neural circuits behind walking and swimming, used to design control for robot walkers, swimmers and crawlers.</p>
+        <ul class="tags"><li>Motor control</li><li>Simulation</li><li>Robotics</li></ul>
+      </article>
+      <article class="card">
+        <p class="when">2011 to 2016 · EU FP7 EMICAB, CITEC</p>
+        <h3>Active touch sensing with neural networks</h3>
+        <p>Echo State Networks that predict self-generated sensor signals so an insect-inspired robot can tell its own motion from real contact.</p>
+        <ul class="tags"><li>Echo State Networks</li><li>Tactile sensing</li></ul>
+      </article>
+      <article class="card">
+        <p class="when">2026 to 2027 · Co-investigator</p>
+        <h3>Robust manipulation of deformable goods</h3>
+        <p>Multi-modal sensing and learning frameworks for robots that handle soft, shape-changing materials. Builds on my work in visual servoing.</p>
+        <ul class="tags"><li>Visual servoing</li><li>Manipulation</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="publications" class="alt">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <p class="lead">Journal articles, conference papers, theses and open data, from locomotion models to applied machine learning.</p>
+    <div class="filters" role="group" aria-label="Filter publications by type" id="pubFilters"></div>
+    <p class="status" id="pubCount" role="status" aria-live="polite"></p>
+    <ol class="pubs" id="pubList" reversed></ol>
+    <noscript><p>Please enable JavaScript to browse the list, or see the <a href="https://dblp.org/pid/20/2695.html" rel="noopener">full list on dblp</a>.</p></noscript>
+    <p><a class="more-link" href="https://scholar.google.com/citations?hl=en&amp;user=673cjEAAAAAJ" rel="noopener">Google Scholar profile</a> &nbsp; <a class="more-link" href="https://dblp.org/pid/20/2695.html" rel="noopener">dblp</a></p>
+  </div>
+</section>
+
+<section id="teaching">
+  <div class="wrap">
+    <h2>Teaching portfolio</h2>
+    <p class="lead">Robotics, control, signal processing and biomedical engineering, from first-year measurements to postgraduate research methods.</p>
+    <div class="teach">
+      <article class="card wide">
+        <h3>Courses taught</h3>
+        <details open><summary>Undergraduate</summary><ul>
+          <li>EE595 Machine Intelligence and Smart Systems</li>
+          <li>EE594 Industrial Robotics and Automation</li>
+          <li>EE580 Introduction to Biomedical Engineering</li>
+          <li>EE501/402 Advanced Control Systems and System Identification</li>
+          <li>EE405/406 Undergraduate Project I and II</li>
+          <li>EE322 Embedded Systems Design</li>
+          <li>EE387 Signal Processing</li>
+          <li>EE251 Principles of Electrical Measurements</li>
+        </ul></details>
+        <details><summary>Postgraduate</summary><ul>
+          <li>EE686 Advanced Digital Signal Processing</li>
+          <li>EE697 Industrial Robotics</li>
+          <li>EE654 Advanced Study in Electrical and Electronic Engineering</li>
+          <li>EE652 and EE656 Research Methods in Electrical and Electronic Engineering</li>
+          <li>EE657 Postgraduate Project</li>
+        </ul></details>
+      </article>
+      <article class="card">
+        <h3>Research supervision</h3>
+        <ul>
+          <li><b>PhD (co-supervisor), 2021 to 2024:</b> structural corrosion detection with high-resolution image processing and deep learning</li>
+          <li><b>MPhil (co-supervisor), 2021 to 2025:</b> visual servoing for mobile robotic manipulators</li>
+          <li><b>MSc (co-supervisor), 2018:</b> dynamic simulation of the insect head–antennal system</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Teaching development</h3>
+        <ul>
+          <li>Future-Ready Educators (DIGITAsia) training of trainers, University of Zagreb, 2025: Education 5.0, Universal Design for Learning, learning analytics, course quality</li>
+          <li>Facilitator of the same series at Peradeniya, 2026</li>
+          <li>150-hour Induction Program for Academic Staff, 2017</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Programme leadership</h3>
+        <ul>
+          <li>Postgraduate Coordinator, Dept. of Electrical and Electronic Engineering, 2023 to 2026</li>
+          <li>Coordinator, Robotics, Control and Automation Lab, since 2022</li>
+          <li>Accreditation assessment panel (Sydney Accord) for an industrial automation and robotics degree, 2025 to 2026</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Workshops and outreach</h3>
+        <ul>
+          <li>Webots dynamic simulation workshops and school robotics events, 2019</li>
+          <li>MATLAB for Biologists webinars, 2021 and 2022</li>
+          <li>Keynote, Robotricks 21/22 robotics webinar series, 2021</li>
+          <li>Guest speaker, Acatelepsy ’25 research day at Mahamaya Girls’ College, Kandy</li>
+          <li>Judge, All Island School Robotics and Innovation Competition (Central Province), 2026</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="alt">
+  <div class="wrap two">
+    <div>
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li><time datetime="2016">2016 to now</time><h3>Senior Lecturer</h3><p>Dept. of Electrical &amp; Electronic Engineering, University of Peradeniya</p></li>
+        <li><time datetime="2011">2011 to 2016</time><h3>Postdoctoral Fellow</h3><p>Biological Cybernetics &amp; CITEC, Bielefeld University, Germany</p></li>
+        <li><time datetime="2006">2006 to 2011</time><h3>Doctoral Student</h3><p>Computational Biology, KTH, Stockholm, Sweden</p></li>
+        <li><time datetime="2003">2003 to 2005</time><h3>Research Assistant</h3><p>University of Peradeniya, Sri Lanka</p></li>
+        <li><time datetime="2002">2002</time><h3>B.Sc.Eng (Hons)</h3><p>Electrical and Electronic Engineering, University of Peradeniya</p></li>
+      </ol>
+    </div>
+    <div>
+      <h2>Skills</h2>
+      <ul class="chips" aria-label="Core competencies">
+        <li>Bio-inspired robotics</li><li>Machine learning</li><li>Neural networks</li><li>Signal and image processing</li><li>Computer vision</li><li>Biomedical engineering</li><li>Dynamic systems modelling</li><li>Embedded systems</li><li>MATLAB</li><li>Webots</li>
+      </ul>
+      <p style="margin-top:1.5rem">I turn these skills into courses and supervised research. See the <a href="#teaching">teaching portfolio</a> for details.</p>
+    </div>
+  </div>
+</section>
+
+<section id="recognition">
+  <div class="wrap two">
+    <div>
+      <h2>Recognition</h2>
+      <ul class="awards">
+        <li><b>Best Paper, Biomedical Engineering</b><br>MERCon 2025, for EEG motor-imagery classification with a hierarchical transformer</li>
+        <li><b>Winner, Robotic Competition</b><br>IEEE Region 10 Humanitarian Technology Conference, 2018 (METABOT)</li>
+        <li><b>Best Student Paper</b><br>ICAART 2014, for a tactile contour-tracing model (Contour-Net)</li>
+        <li><b>SIDA scholarship</b><br>Full funding for doctoral research at KTH, 2005</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Service</h2>
+      <ul class="awards">
+        <li><b>Chairman</b>, IEEE Sri Lanka Section, Central Region Subsection, 2025/26</li>
+        <li><b>Track Chair</b>, iPURSE 2026; Session chair at ICIIS and IEEE HTC</li>
+        <li><b>Member</b>, committee on Sri Lanka’s AI Strategy 2023 to 2028</li>
+        <li><b>Reviewer</b> for IEEE Transactions on Cognitive and Developmental Systems and other journals</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="record">
+  <div class="wrap">
+    <h2>Full record</h2>
+    <p class="lead">Everything in one place: projects, collaborators, service, talks and honours. Open a group to read it.</p>
+    <div id="recordList"></div>
+    <noscript><p>Please enable JavaScript to read the full record, or <a href="https://web2.ee.pdn.ac.lk/sites/default/files/2025-06/CV2025_06.pdf" rel="noopener">download the CV</a>.</p></noscript>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap">
+    <h2>Let’s talk</h2>
+    <p class="lead">Interested in collaborating, supervising or inviting me to speak? Write to me.</p>
+    <div class="contact-grid">
+      <div>
+        <ul class="contact-list">
+          <li><a href="mailto:nalin@ee.pdn.ac.lk">nalin@ee.pdn.ac.lk</a></li>
+          <li><a href="tel:+94812393427">+94 81 239 3427</a></li>
+          <li><a href="https://www.linkedin.com/in/nalinharischandra" rel="noopener">LinkedIn profile</a></li>
+          <li><a href="https://web2.ee.pdn.ac.lk/sites/default/files/2025-06/CV2025_06.pdf" rel="noopener">Download CV (PDF, June 2025)</a></li>
+        </ul>
+        <address>Department of Electrical and Electronic Engineering<br>Faculty of Engineering, University of Peradeniya<br>Peradeniya 20400, Sri Lanka · Room WU-7</address>
+      </div>
+      <form id="form" novalidate>
+        <label for="name">Your name<input id="name" name="name" autocomplete="name" required></label>
+        <label for="email">Your email<input id="email" name="email" type="email" autocomplete="email" required></label>
+        <label for="msg">Message<textarea id="msg" name="msg" required></textarea></label>
+        <button class="btn btn-primary" type="submit">Open in my email app</button>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr">2026</span> Nalin Harischandra. Information adapted from <a href="https://sites.google.com/view/nalin-harischandra/home" rel="noopener">sites.google.com/view/nalin-harischandra</a>. <a class="totop" href="#top">Back to top</a></div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement,menu=document.getElementById('menu'),mb=document.getElementById('menuBtn'),
+      mi=document.getElementById('menuIcon'),tb=document.getElementById('theme'),ti=document.getElementById('themeIcon');
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  function setMenu(open){menu.classList.toggle('open',open);mb.setAttribute('aria-expanded',open);
+    mb.setAttribute('aria-label',open?'Close menu':'Open menu');mi.textContent=open?'✕':'☰';}
+  mb.addEventListener('click',function(){setMenu(!menu.classList.contains('open'));});
+  menu.addEventListener('click',function(e){if(e.target.tagName==='A')setMenu(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('open')){setMenu(false);mb.focus();}});
+
+  function isDark(){var t=root.getAttribute('data-theme');
+    return t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;}
+  function paint(){var d=isDark();ti.textContent=d?'☀':'☾';tb.setAttribute('aria-pressed',d);
+    tb.setAttribute('aria-label',d?'Switch to light theme':'Switch to dark theme');}
+  try{var s=localStorage.getItem('theme');if(s)root.setAttribute('data-theme',s);}catch(e){}
+  paint();
+  tb.addEventListener('click',function(){var n=isDark()?'light':'dark';root.setAttribute('data-theme',n);
+    try{localStorage.setItem('theme',n);}catch(e){}paint();});
+
+  var f=document.getElementById('form'),st=document.getElementById('status');
+  f.addEventListener('submit',function(e){e.preventDefault();
+    var n=f.name.value.trim(),m=f.email.value.trim(),b=f.msg.value.trim();
+    if(!n||!/^\S+@\S+\.\S+$/.test(m)||!b){st.textContent='Please fill in your name, a valid email and a message.';return;}
+    var body=b+'\n\n— '+n+' ('+m+')';
+    window.location.href='mailto:nalin@ee.pdn.ac.lk?subject='+encodeURIComponent('Message from your website')+'&body='+encodeURIComponent(body);
+    st.textContent='Your email app should open with the message ready to send.';});
+})();
+</script>
+<script>
+(function(){
+var T={j:'Journal',c:'Conference',r:'Theses & reports',d:'Data & software'};
+var D=[
+['j',2026,'Enhancing low-cost PM2.5 air quality monitoring sensors through sensor calibration using regression and echo-state network models','Senarathna M, Attanayake G, Bergin MH, Bhave PV, Vithanage M, Harischandra N, Bowatte G','Environmental Monitoring and Assessment 198, 786','https://doi.org/10.1007/s10661-026-15623-4'],
+['j',2026,'Adaptive Hybrid Visual Servo Control with Dynamic Smoothing for Enhanced Robotic Manipulator Control','Perera MSS, Samaranayake BGLT, Harischandra N','Engineer: Journal of the Institution of Engineers, Sri Lanka 59(1)','https://doi.org/10.4038/engineer.v59i1.7728'],
+['j',2025,'Metal loss defect detection and depth estimation using multi-spectral image analysis of cooling excited steel specimen with corrosion','Egodawela S, Gostar AK, Buddika HADS, Harischandra N, Dhammika AJ, Mahmoodian M','Scientific Reports 15, 23894','https://www.nature.com/articles/s41598-025-88528-w'],
+['j',2025,'An RF-CNN pipeline for predicting PM2.5 concentration in Sri Lanka','Attanayake G, Senarathna M, Bergin M, Carlson D, Bhave PV, Bowatte G, Harischandra N','Journal of Hazardous Materials Advances 19, 100782','https://doi.org/10.1016/j.hazadv.2025.100782'],
+['j',2024,'Multi-Spectral Imaging and Spectral Unmixing for Characterization of Relative Phase Composition of Steel Corrosion Products','Egodawela S, Gostar AK, Buddika HADS, Harischandra N, Abeykoon D, White PA, Mahmoodian M','IEEE Sensors Journal 24(22), 37879\u201337893','https://ieeexplore.ieee.org/document/10605738'],
+['j',2024,'A Deep Learning Approach for Surface Crack Classification and Segmentation in Unmanned Aerial Vehicle Assisted Infrastructure Inspections','Egodawela S, Gostar AK, Buddika HADS, Dhammika AJ, Harischandra N, Navaratnam S, Mahmoodian M','Sensors 24(6), 1936','https://doi.org/10.3390/s24061936'],
+['j',2021,'Control of a 6DOF mobile manipulator with object detection and tracking using stereo vision','Wijethunga PWSI, Chandrawansa IA, Rathnayake BMDT, Harischandra N, Weerakoon WMMTS, Samaranayake BGLT','Journal of Instrumentation 8(1), 1\u201313','http://www.instrumentationjournal.com/inst/ch/reader/view_abstract.aspx?file_no=20210101&flag=1'],
+['j',2019,'Evaluation of linear and non-linear activation dynamics models for insect muscles','Harischandra N, Clare AJ, Zakotnik J, Blackburn LML, Matheson T, D\u00fcrr V','PLoS Computational Biology 15(10), e1007437','https://doi.org/10.1371/journal.pcbi.1007437'],
+['j',2019,'Sensorless terrain estimation and torque control of a wheeled mobile robot','Rathnapala JDCC, Jayathilake MUB, Rathnayake RMUKHMK, Samaranayake L, Harischandra N','Journal of Instrumentation 6(2), 41\u201348','https://instrumentationjournal.com/index.php/instr/article/view/83/67'],
+['j',2019,'Distance estimation and material classification of a compliant tactile sensor using vibration modes and Support Vector Machine','Gunasekara SR, Kaldera HNTK, Harischandra N, Samaranayake L','Journal of Instrumentation 6(1), 34\u201347','https://instrumentationjournal.com/index.php/instr/article/view/72/54'],
+['j',2015,'Shape recognition through tactile contour tracing: a simulation study','Krause AF, Harischandra N, D\u00fcrr V','Transactions on Computational Collective Intelligence XX, LNCS 9420, 54\u201377','https://link.springer.com/chapter/10.1007/978-3-319-27543-7_3'],
+['j',2015,'Stable phase-shift despite quasi-rhythmic movements: a CPG-driven dynamic model of active tactile exploration in an insect','Harischandra N, Krause AF, D\u00fcrr V','Frontiers in Computational Neuroscience 9, 107','https://doi.org/10.3389/fncom.2015.00107'],
+['j',2013,'Decoding the mechanisms of gait generation in salamanders by combining neurobiology, modeling and robotics','Bicanski A, Ryczko D, Knuesel J, Harischandra N, Charrier V, Ekeberg \u00d6, Cabelguen J-M, Ijspeert AJ','Biological Cybernetics 107(5), 545\u2013564','https://link.springer.com/article/10.1007%2Fs00422-012-0543-1'],
+['j',2012,'A computational model of visually guided locomotion in lamprey','Sarvestani IK, Kozlov A, Harischandra N, Grillner S, Ekeberg \u00d6','Biological Cybernetics 107(5), 497\u2013512','https://link.springer.com/article/10.1007%2Fs00422-012-0524-4'],
+['j',2011,'Sensory feedback plays a significant role in generating walking gait and in gait transition in salamanders: a simulation study','Harischandra N, Knuesel J, Kozlov A, Bicanski A, Cabelguen J-M, Ijspeert A, Ekeberg \u00d6','Frontiers in Neurorobotics 5, 3','https://doi.org/10.3389/fnbot.2011.00003'],
+['j',2010,'A 3D musculo-mechanical model of the salamander for the study of different gaits and modes of locomotion','Harischandra N, Cabelguen J-M, Ekeberg \u00d6','Frontiers in Neurorobotics 4, 112','https://doi.org/10.3389/fnbot.2010.00112'],
+['j',2008,'System identification of muscle-joint interactions of the cat hind limb during locomotion','Harischandra N, Ekeberg \u00d6','Biological Cybernetics 99(2), 125\u2013138','https://link.springer.com/article/10.1007/s00422-008-0243-z'],
+['c',2025,'Classification of Same Limb Motor Imagery EEG Using Temporal Attention Based Hierarchical Transformer','Liyanage M, Gunasekara P, Laksara R, Ranaweera RD, Wijayakulasooriya JV, Harischandra N, Dassanayake T','MERCon, Moratuwa, pp. 599\u2013604','https://doi.org/10.1109/MERCon67903.2025.11217081','Best paper'],
+['c',2023,'Image-Based Condition Monitoring of Transmission Line Conductors Using Image Processing and Deep Neural Networks','Senevirathna SK, Udawatte HE, Fernando MARM, Harischandra N, Ekanayake C','IEEE ICIIS 2023, pp. 388\u2013393','https://doi.org/10.1109/ICIIS58898.2023.10253531'],
+['c',2023,'A Pattern Recognition Neural Network Approach for an SSVEP-Based Brain-Computer Interface','Jayarathne SK, Rajapakshe OP, Siriwardhana SM, Kim K, Dassanayake T, Harischandra N, Wijayakulasooriya J, Ranaweera R','IEEE ICIIS 2023, pp. 447\u2013452','https://doi.org/10.1109/ICIIS58898.2023.10253527'],
+['c',2023,'Enhanced Frequency Domain Analysis for Detecting Wild Elephants in Asia Using Acoustics','Ranasinghe UD, Abeyrathne SK, Samaranayake L, Weerakoon TK, Harischandra N, Dissanayake G','IEEE ICIIS 2023, pp. 140\u2013145','https://doi.org/10.1109/ICIIS58898.2023.10253540'],
+['c',2022,'Corrosion detection and severity estimation using spectral imaging and active thermography','Egodawela S, Buddika HADS, Harischandra N, Dhammika AJ, Gostar AK, Mahmoodian M','Annual Sessions 2022, Society of Structural Engineers Sri Lanka',''],
+['c',2021,'A convolutional neural network based early warning system to prevent elephant-train collisions','Gunasekara S, Jayasuriya M, Harischandra N, Samaranayake L, Dissanayake G','IEEE ICIIS 2021, pp. 271\u2013276','https://doi.org/10.1109/ICIIS53135.2021.9660651'],
+['c',2021,'Design of a computed torque controller based joint controller for PUMA 560 manipulator','Gunasekara S, Samaranayake L, Harischandra N','IEEE ICIIS 2021, pp. 353\u2013358','https://doi.org/10.1109/ICIIS53135.2021.9660686'],
+['c',2021,'Concrete Crack Detection and Segmentation in Images Collected by Unmanned Aerial Vehicles','Egodawela S, Buddika HADS, Dhammika AJ, Harischandra N','IESL Kandurata Chapter Annual Sessions',''],
+['c',2021,'A vision-based early warning system to prevent elephant-train collisions','Gunasekara S, Jayasuriya M, Harischandra N, Samaranayake L, Dissanayake G','Intl. Conf. on Wildlife Technologies and Wildlife Conservation (ICWTWC), London','https://publications.waset.org/abstracts/138663/pdf'],
+['c',2020,'2D Navigation of a four wheeled omnidirectional mobile robot in an unknown terrain using SLAM','Karunarathne TMIH, Karunarathne RMUGCSK, Gayashan HAKS, Samaranayake BGLT, Harischandra N','IEEE International WIE Symposium','https://ieeewie.lk/symposium/2020-2/'],
+['c',2020,'Elephant train collision prevention system','Samaranayake L, et al.','IROS Workshop on Humanitarian Robotics, Las Vegas','https://humanitarianrobotics.com/2020/11/08/elephant-train-collision-prevention-system/'],
+['c',2020,'Generalizing foreground estimation algorithms in dynamic background conditions','Jayathilake G, et al.','International Research Conference of SLTC (IRC-2020)','http://repo.sltc.ac.lk/handle/1/81'],
+['c',2018,'METABOT: A metal tactile robot based on active sensing','Gunasekara SR, Kaldera HNTK, Harischandra N, Samaranayake L','6th IEEE Region 10 Humanitarian Technology Conference, Colombo','http://dx.doi.org/10.13140/RG.2.2.26946.61129','Robotics competition winner'],
+['c',2015,'A CPG driven dynamic model for the study of active tactile sensing in an insect','Harischandra N, Hoinville T, Krause AF, D\u00fcrr V','Society for Neuroscience, Neuroscience Meeting Planner, Chicago',''],
+['c',2015,'A 3D dynamic model for the study of central drive of antennal movements in insects','Harischandra N, Krause AF, D\u00fcrr V','11th G\u00f6ttingen Meeting of the German Neuroscience Society','https://www.nwg-goettingen.de/2015/default.asp'],
+['c',2015,'Integrating touch and vision in stick insects and insectoid robots','Hoinville T, Harischandra N, D\u00fcrr V','11th G\u00f6ttingen Meeting of the German Neuroscience Society','https://www.nwg-goettingen.de/2015/default.asp'],
+['c',2014,'Insect-inspired tactile contour sampling using vibration-based robotic antennae','Hoinville T, Harischandra N, Krause AF, D\u00fcrr V','Living Machines 2014, LNCS 8608, pp. 118\u2013129','http://link.springer.com/chapter/10.1007/978-3-319-09435-9_11'],
+['c',2014,'Contour-Net: a model for tactile contour-tracing and shape-recognition','Krause AF, Hoinville T, Harischandra N, D\u00fcrr V','ICAART 2014, pp. 92\u2013101','http://www.scitepress.org/DigitalLibrary/Index/DOI/10.5220/0004821700920101','Best student paper'],
+['c',2013,'Prediction of self-induced mechanoreceptive sensor readings in an insect-inspired active tactile sensing system','Harischandra N, D\u00fcrr V','Adaptive Motion of Animals and Machines (AMAM) 2013, pp. 59\u201362','http://adaptivemotion.org/AMAM2013/uploads/Main/AMAM2013_Proceedings.pdf'],
+['c',2012,'A forward model for an active tactile sensor using Echo State Networks','Harischandra N, D\u00fcrr V','IEEE ROSE 2012, pp. 103\u2013108','http://ieeexplore.ieee.org/xpl/articleDetails.jsp?tp=&arnumber=6402605'],
+['c',2011,'Modeling locomotor CPG: from simple to complex (a case study)','Harischandra N','Invited talk, CNS 2011 workshop on modelling central pattern generators, Stockholm',''],
+['c',2008,'Neuromechanical simulation in the study of cat and salamander locomotion','Harischandra N, Ekeberg \u00d6','Poster, Motor Network Meeting, Lund University',''],
+['c',1998,'Adsorption characteristics of organic dyes on ball clay','Priyantha N, Harischandra N, Keerthiratne S','Proceedings of the Sri Lanka Association for the Advancement of Science, p. 316',''],
+['r',2024,'Artificial Intelligence in Sri Lanka: a white paper to guide a comprehensive national AI strategy','Committee on Formulating a Strategy for Artificial Intelligence (CFSAI)','Presidential Secretariat, facilitated by UNDP Sri Lanka','https://mot.gov.lk/assets/files/AI%20White%20Paper%20March%202024-c09aa49f7990358ad1442103b804511d.pdf'],
+['r',2011,'Computer simulation of the neural control of locomotion in the cat and the salamander','Harischandra N','Doctoral thesis, KTH Royal Institute of Technology (TRITA-CSC-A 2011:20)','http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-47362'],
+['r',2008,'Computer simulation of the neural control of locomotion in the cat','Harischandra N','Technical licentiate thesis, KTH (TRITA-CSC-A 2008:4)','http://www.diva-portal.org/kth/theses/abstract.xsql?dbid=4692'],
+['r',2007,'Building a computer simulator for the study of stepping of the cat','Harischandra N','Technical report TRITA-CSC-CB 2007:01, KTH','http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-26061'],
+['d',2019,'Activation dynamics data for locust hind leg extensor muscle','Clare AJ, Blackburn LML, Harischandra N, Zakotnik J, D\u00fcrr V, Matheson T','Dataset, Bielefeld University','http://doi.org/10.4119/unibi/2937068'],
+['d',2019,'Insect Muscle Activation Dynamics Simulator (IMADSim)','Harischandra N, Clare A, Zakotnik J, Blackburn L, Matheson T, D\u00fcrr V','MATLAB File Exchange','https://in.mathworks.com/matlabcentral/fileexchange/72487-insect-muscle-activation-dynamics-simulator-imadsim']
+];
+var list=document.getElementById('pubList'),bar=document.getElementById('pubFilters'),cnt=document.getElementById('pubCount'),cur='all';
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e;}
+function render(){
+  list.textContent='';var n=0;
+  D.forEach(function(d){
+    if(cur!=='all'&&d[0]!==cur)return;n++;
+    var li=el('li','pub'),box=el('div'),t=el('p','t'),au=el('p','au'),v=el('p','v');
+    li.appendChild(el('span','yr',d[1]));
+    if(d[5]){var a=el('a',null,d[2]);a.href=d[5];a.rel='noopener';t.appendChild(a);}else t.textContent=d[2];
+    d[3].split('Harischandra N').forEach(function(part,i){if(i)au.appendChild(el('b',null,'Harischandra N'));au.appendChild(document.createTextNode(part));});
+    v.appendChild(document.createTextNode(d[4]));
+    if(d[6])v.appendChild(el('span','badge',d[6]));
+    box.appendChild(t);box.appendChild(au);box.appendChild(v);li.appendChild(box);list.appendChild(li);
+  });
+  cnt.textContent='Showing '+n+' of '+D.length+' publications';
+}
+function mk(key,label){
+  var b=el('button',null,label+' ('+(key==='all'?D.length:D.filter(function(d){return d[0]===key;}).length)+')');
+  b.type='button';b.dataset.k=key;b.setAttribute('aria-pressed',key===cur);
+  b.addEventListener('click',function(){cur=key;[].forEach.call(bar.children,function(x){x.setAttribute('aria-pressed',x.dataset.k===cur);});render();});
+  bar.appendChild(b);
+}
+mk('all','All');Object.keys(T).forEach(function(k){mk(k,T[k]);});
+render();
+})();
+</script>
+<script>
+(function(){
+var G=[
+['Grants and projects',[
+'2026\u20132027 | Multidisciplinary Research Grant 287_MRG_2026, University of Peradeniya: unified multi-modal sensor based control and learning frameworks for robust manipulation of deformable materials and goods | Co-investigator; PI Prof. B.G.L.T. Samaranayake',
+'2024\u20132027 | DIGITAsia: Digital Transformation of Asian Higher Education, co-funded by Erasmus+ | Team member, UoP; Lead Technical Personnel Prof. Sakunthala Y. Ekanayake; Project Director Prof. Igor Balaban, University of Zagreb',
+'2021\u20132024 | Building Capacity to Improve Air Quality in South Asia: reducing PM2.5 through low-cost sensor network driven policy decisions | Team member, UoP; Lead Technical Personnel Dr. Gayan Bowatte and Prof. Meththika Vithanage; Project Director Prof. Mike Bergin, Duke University',
+'2022\u20132024 | University Research Grant URG/2022/33/E: digital twins of ancient stupa structures to study structural defects and suggest remedial measures | Collaborator; PI Dr. H.A.D.S. Buddika',
+'2021\u20132022 | NVIDIA Applied Research Accelerator Program: elephant\u2013train collision prevention system | Team member; PIs Prof. B.G.L.T. Samaranayake and Prof. Gamini Dissanayake (UTS)',
+'Medical ventilator design and repair project | Team member, Peradeniya Biomedical Engineering Research Group (PBER), with the Faculty of Medicine, UoP',
+'2019\u20132020 | IEEE RAS-SIGHT: elephant\u2013train collision prevention system | Team member; PIs Dr. B.G.L.T. Samaranayake and Prof. K.M. Liyanage; Prof. Gamini Dissanayake (UTS)',
+'2017\u20132019 | University Research Grant URG/2017/25/E: visual servoing for mobile robotic manipulators | Collaborator with Dr. B.G.L.T. Samaranayake',
+'2014\u20132016 | CITEC (EXC 277) Grant, Bielefeld University: sensory coupled CPG network for adaptive control of active touch | PI Prof. Volker D\u00fcrr',
+'2011\u20132014 | EU FP7 EMICAB: Embodied Motion Intelligence for Cognitive, Autonomous Robots (Grant 270182) | Team member, Bielefeld University',
+'2008\u20132011 | EU FP7 LAMPETRA: life-like artefacts for motor-postural experiments and new control technologies inspired by rapid animal locomotion | Team member, KTH']],
+['Collaborators, present and past',[
+'Dr. R.D.B. Ranaweera | Electrical and Electronic Engineering, University of Peradeniya',
+'Dr. H.A.D.S. Buddika | Civil Engineering, University of Peradeniya',
+'Dr. Gayan Bowatte | Basic Science, Faculty of Allied Health Sciences, University of Peradeniya',
+'Prof. Gamini Dissanayake | UTS Robotics, University of Technology Sydney, Australia',
+'Prof. Lilantha Samaranayake | Electrical and Electronic Engineering, University of Peradeniya',
+'Dr. Tom Matheson | University of Leicester, United Kingdom',
+'Prof. Volker D\u00fcrr | Biological Cybernetics, Bielefeld University, Germany',
+'Prof. Auke Ijspeert | BioRob, EPFL, Lausanne, Switzerland',
+'Prof. Jean-Marie Cabelguen | INSERM U862, Bordeaux, France',
+'Prof. Sten Grillner | Nobel Institute for Neurophysiology, Karolinska Institutet, Sweden',
+'Prof. Keir Pearson | Physiology, University of Alberta, Canada',
+'Prof. \u00d6rjan Ekeberg | Computational Biology, KTH, Sweden']],
+['Memberships and societies',[
+'Senior Member, IEEE | Member, IEEE Robotics and Automation Society | Member, IEEE Computational Intelligence Society',
+'Member, Organization for Computational Neurosciences (OCNS)',
+'Associate Member, Institution of Engineers, Sri Lanka (IESL) | Associate Member, Engineering Council, Sri Lanka (ECSL)',
+'2014\u20132016 | Member, German Neuroscience Society and FENS; Member, CITEC',
+'2008\u20132012 | Member, Stockholm Brain Institute, Karolinska Institutet',
+'2007\u20132012 | Member, Translational Sensorimotor Network (TSN), Sweden']],
+['Review and editorial service',[
+'Track Chair, Engineering Intelligent, Sustainable, and Human-Centric Systems, iPURSE 2026',
+'Reviewer, MERCon 2026 | Reviewer, IERS 2025 (NERDC, Sri Lanka)',
+'Technical Program Committee and reviewer, ICIIS 2025, 2023, 2021, 2019, 2017 and 2015',
+'Reviewer, IEEE Transactions on Cognitive and Developmental Systems',
+'Reviewer, IEEE Region 10 Humanitarian Technology Conference: HTC 2023, 2019; Track Chair and TPC, HTC 2018',
+'Reviewer, WIESymp 2021 (IEEE WIE Sri Lanka) | Reviewer, YSCMR 2021 (NIFS Sri Lanka) | Reviewer, iCMA 2019 (University of Sri Jayewardenepura)',
+'TPC member, ICORIS 2019, Bali, Indonesia | Track Chair, Biomedical Engineering, ICIIS 2017',
+'Resource person, tutorial on brain-inspired computing, neural control mechanisms and biomedical instrumentation, ICIIS 2019',
+'Journal reviewer: Journal of the National Science Foundation of Sri Lanka | Journal of Control and Intelligent Systems (2016 to date) | Journal of Computational and Nonlinear Dynamics, ASME (2015 to date) | International Journal of Advanced Robotic Systems (2014 to date)']],
+['Conference session chairing',[
+'ICIIS 2025 | Session co-chair: Artificial Intelligence, Signal and Image Processing, and Intelligent Systems; Session co-chair: Embedded Systems, Electronics, Instrumentation, and Biomedical Engineering',
+'ICIIS 2023 | Session chair: Biomedical Engineering and Instrumentation; Session co-chair: Control, Robotics and Automation',
+'ICIIS 2021 | Session chair: Artificial Intelligence, Signal and Image Processing; Session co-chair: Biomedical Engineering and Biomechanics',
+'ICIIS 2019 | Session co-chair: Robotics, Control and Automation; Session co-chair: Signal Processing',
+'IEEE HTC 2018, SLIIT Colombo | Session chair: Biomedical Engineering',
+'ICIIS 2017 | Session co-chair: Advances in Field Robotics; Session co-chair: Advances in Robot Control']],
+['Talks, presentations and workshops',[
+'Jul 2026 | Nominee for the Faculty of Engineering, ToT workshop on AI in Higher Education: national rollout of the UGC AI Policy Framework, University of Colombo',
+'Jun 2026 | Invitee for the University of Peradeniya, National AI Institute stakeholder session, Hilton Colombo (LEARN)',
+'Oct 2025 | Workshop contributor, DIGITAsia consortium meeting and capstone project workshop, Maldives',
+'Mar 2025 | Guest speaker, Exploring the World of Scientific Research and Innovation, Acatelepsy \u201925, Mahamaya Girls\u2019 College, Kandy',
+'Feb 2025 | Member, DIGITAsia kick-off meeting, Sri Lanka',
+'Aug 2024 | RF-CNN pipeline for forecasting PM2.5 levels in Sri Lanka, air-quality consortium workshop (Duke University)',
+'Jul 2024 | Invitee, conference on improving air quality in lower-middle income countries, JRDC Peradeniya',
+'May 2024 | Guest speaker, Traversing the Cosmos: evolution of rovers in space exploration, SEDS OUSL, Colombo',
+'Oct 2023 | Invitee, AI Readiness Assessment workshop, UNDP Sri Lanka and Presidential Secretariat, BMICH',
+'Oct 2023 | Workshop on examination rules and good practices, Faculty of Engineering',
+'Aug 2023 | Invitee, Forum of AI and Multidisciplinary Research, PURES 2023',
+'Aug 2023 | Participant, awareness session on air quality monitoring, Central Environmental Authority',
+'Aug 2023 | Spatial-temporal deep learning model for improving prediction accuracy of satellite image based PM2.5, regional air-quality workshop (UoP and Duke)',
+'Jul 2023 | Invitee, round table on using AI for developing policy measures, AI4COVID-Impact Conference, Kandy',
+'Jan 2023 | Training on motion capture, EMG and IMU systems, Institute of Sports Medicine, Colombo',
+'Sep 2022 | Associating PM2.5 and meteorological data with satellite images from PlanetScope, seminar for the Pakistan team',
+'May 2022 | Robot design using computer aided tools, simulation and control, workshop for agriculture undergraduates (AHEAD project)',
+'Feb 2022 | Introduction to MATLAB for Biologists, advanced course webinar, University Research Council',
+'Sep 2021 | Introduction to MATLAB for Biologists, webinar, University Research Council',
+'Sep 2021 | Certificate, BeiDou technologies and applications training workshop, Chinese Academy of Sciences',
+'Jul 2021 | Keynote, Robotricks 21/22 robotics webinar series, IEEE IAS Student Chapter, UoP',
+'Nov 2020 | Participant, Workshop on Humanitarian Robotics, IROS 2020',
+'Nov 2020 | Shape up the future professionals, EEES public seminar series',
+'Dec 2019 | Decoding the mechanisms of motor control in animals by combining neurobiology, modeling and robotics, ICIIS 2019 tutorial',
+'Sep 2019 | Introduction to dynamic simulation: Webots tutorial, Future P-BOTS 2019 school robotic challenge',
+'Sep 2019 | Workshop on the Webots dynamic simulator, IEEE IAS Student Chapter',
+'Sep 2019 | Planning for the future, EEES public seminar series',
+'May and Mar 2019 | Workshops on internal quality assurance and on outcome based education',
+'Jul 2017 | Guest lecture on motor control in animals, IEEE Sri Lanka Central Region Subsection',
+'Oct 2016 | Research and development student seminars, Sri Lanka Telecom',
+'2015 | Moving the senses: from motion sensing to animals in motion, ZIF workshop, Bielefeld | Sensory coupled CPG network for adaptive control of active touch, CITEC Club, Bielefeld | 3rd Symposium of the Arthropod Neuroscience Network, G\u00f6ttingen (2014)',
+'2013 | Visual-tactile integration and tactile attention module, EMICAB review meeting, Bielefeld | Prediction of self-induced mechanoreceptive sensor readings, AMAM 2013, Darmstadt',
+'2012 | A forward model for an active tactile sensor using Echo State Networks, ROSE 2012, Magdeburg, and the EMICAB consortium meeting, Catania',
+'Dec 2011 | Public defence of the doctoral thesis, Stockholm; Opponent Dr. Silvia Gruhn | Forward models for an active tactile sensor, EMICAB meeting, Aachen | ICIRA 2011, Aachen',
+'2010\u20132011 | LAMPETRA consortium meeting, Stockholm | Invited talk, neuro-mechanical simulations in the study of locomotion, EPFL, Lausanne, with a research collaboration visit',
+'2008 | Poster, Motor Network Meeting, Lund | Licentiate thesis defence, Stockholm; Opponent Prof. John Hallam | Workshops of the Stockholm Brain Institute (2007, 2008) and on action\u2013perception | Neuro-mechanical simulations, Computational Biology retreat, KTH (2007)',
+'2005\u20132006 | Research collaborators meetings, Institute of Advanced Study, Berlin | Brain Interest Group talk, Faculty of Medicine, UoP | Data acquisition and instrument control using LabVIEW | Brain-prosthetic and brain-computer interfacing using EEG | Industrial motion control workshop (2004)']],
+['Other activities and service',[
+'Oct 2026 | Member of the TPC, IEEE ICEEET 2026, NED University, Karachi, with DEEE, UoP',
+'Jul 2026 | Judge panel, All Island School Robotics and Innovation Competition, Central Province',
+'2026 | Facilitator, Future-Ready Educators: DIGITAsia Training Series, UoP',
+'2025\u20132026 | Accreditation assessment panel (Sydney Accord), BET Honours in Industrial Automation and Robotics, University of Kelaniya, appointed by IESLAB',
+'2025 | Participant, DIGITAsia training of trainers, University of Zagreb LMS',
+'2025/26 | Chairman, Central Region Subsection, IEEE Sri Lanka Section',
+'2025 | Financial Chair, ICIIS 2025',
+'2023 to date | Webmaster, Peradeniya Engineering Faculty Alumni Association',
+'2023 | Local organizing committee, regional air-quality workshop (UoP and Duke)',
+'2023\u20132024 | Member, Committee to Formulate a Strategy for Artificial Intelligence of Sri Lanka 2023\u20132028, Presidential Secretariat and Ministry of Technology',
+'2023\u20132026 | Postgraduate Coordinator, Dept. of Electrical and Electronic Engineering',
+'2023 | General Co-chair and Conference Secretary, ICIIS 2023',
+'2022 to date | Webmaster, Dept. of Electrical and Electronic Engineering | Laboratory Coordinator, Robotics, Control and Automation Lab (since Sep 2022)',
+'2019\u20132023 | Member, Faculty E-Learning and Web Development Committee',
+'2021 | Financial Chair, ICIIS 2021 | 2019: Financial Chair, ICIIS 2019',
+'2019\u20132022 | Treasurer, Central Region Subsection, IEEE Sri Lanka Section',
+'2020\u20132022 | Senior Treasurer, Robotics Society, University of Peradeniya',
+'2020 | Chairman, organizing committee for Semester 4 exams, E16 batch',
+'2019 | Organizing committee, Future P-Bots school robotic challenge | TEC member, DEEE | Member, Faculty Quality Assurance Cell | Co-chair, EEERaPS 2019',
+'2018 | Temporary Senior Student Counselor, Faculty of Engineering',
+'2017 | Local conference management, ICIIS 2017 | Logistics committee, orientation for E16 students | Career Fair 2017 organizing committee | Training of Outbound Trainer program (GTCC and ITCGU)',
+'2014\u20132015 | Organizing committee, CITEC Graduate School retreats and research symposia, Bielefeld',
+'2013\u20132015 | Member, international advisory panel, ICIIS 2013 and 2015',
+'2011 | Local conference management, Computational Neuroscience Meeting CNS 2011, Stockholm',
+'2006 | Local conference management, ICIIS 2006, Faculty of Engineering, UoP',
+'2003\u20132005 | System administrator, postgraduate laboratory, DEEE | Coordinator, Electronics and Instrumentation lab, E-Techno and Industrial Day (2003)',
+'2000\u20132001 | Engineering Jubilee Exhibition | 5S good housekeeping workshop (Project SMED)']],
+['Honours and scholarships',[
+'2025 | Best Paper Award, Biomedical Engineering, MERCon 2025: classification of same limb motor imagery EEG using a temporal attention based hierarchical transformer',
+'2018 | Winner, Robotic Competition (open category), IEEE R10 HTC, Colombo: METABOT, a metal tactile robot based on active sensing',
+'2014 | Best Student Paper, ICAART 2014: Contour-Net, a model for tactile contour-tracing and shape-recognition',
+'2005 | SIDA full scholarship for doctoral research in Computer Science at KTH, Sweden',
+'2003 | University Prize for Academic Excellence, General Convocation, UoP',
+'2002 | Prof. E.O.E. Pereira Prize for best performance in the final examination in Engineering, part II',
+'1999 | Ananda Amarasinghe Memorial Prize in Engineering and University Scholarship for the best performance in the First Examination in Engineering',
+'1998 | Mahapola Scholarship; study tour to Bangkok for the best A/L performance | 1996: A/L district rank 1 (Kandy), island rank 3; Dr. W.P. Jayasinghe Challenge Trophy; Devadasan Memorial Trophy for best all-rounder, Kingswood College',
+'1993 | Best results in G.C.E. (O/L), Kingswood College, Kandy']],
+['Education and coursework',[
+'2011 | Ph.D. in Computer Science, KTH Royal Institute of Technology, Stockholm',
+'2008 | Technical Licentiate Degree in Computer Science, KTH',
+'2002 | B.Sc.Eng (Hons) in Electrical and Electronic Engineering, University of Peradeniya; final year project: PC based fetal heart rate monitoring system',
+'1996 and 1993 | G.C.E. A/L and O/L, Kingswood College, Kandy',
+'KTH and Karolinska doctoral courses | Embodied Cognition | Introduction to Model Order Reduction | Bioinformatics | Basal Ganglia and Decision Making | Computational Modeling (SBI) | Mathematical Modeling of Biological Systems | High Performance Computing | Neuroscience: from ion channels to behavior | Numerical Solutions for ODE/DAE | Image Analysis and Computer Vision | Artificial Neural Networks (advanced) | Machine Learning | Numerical Solutions for Differential Equations',
+'1997\u20131998 | Junior Research Assistant, Postgraduate Institute of Science, UoP']]
+];
+var box=document.getElementById('recordList');
+function el(t,x){var e=document.createElement(t);if(x)e.textContent=x;return e;}
+G.forEach(function(g,i){
+  var d=el('details'),sm=el('summary',g[0]),c=el('span','('+g[1].length+')');sm.appendChild(c);d.appendChild(sm);
+  var ul=el('ul');
+  g[1].forEach(function(r){
+    var p=r.split(' | '),li=el('li'),first=p[0];
+    if(/^[A-Z0-9][^|]{0,22}$/.test(first)&&/\d/.test(first)&&p.length>1){var b=el('b',first);li.appendChild(b);li.appendChild(document.createTextNode(' '+p[1]));p.slice(2).forEach(function(x){var sm2=el('small',x);li.appendChild(sm2);});}
+    else{li.appendChild(document.createTextNode(p[0]));p.slice(1).forEach(function(x){li.appendChild(el('small',x));});}
+    ul.appendChild(li);
+  });
+  d.appendChild(ul);if(i===0)d.open=true;box.appendChild(d);
+});
+})();
+</script>
+<script>
+(function(){
+var bar=document.getElementById('bar'),tick=false;
+function upd(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?Math.min(scrollY/h,1):0)+')';tick=false;}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});upd();
+var links=[].slice.call(document.querySelectorAll('#menu a')),map={};
+links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.removeAttribute('aria-current');});var a=map[e.target.id];if(a)a.setAttribute('aria-current','true');}});},{rootMargin:'-45% 0px -50% 0px'});
+  Object.keys(map).forEach(function(id){var t=document.getElementById(id);if(t)io.observe(t);});
+}
+})();
+</script>
+</body>
+</html>
