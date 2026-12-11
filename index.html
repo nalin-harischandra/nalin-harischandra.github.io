@@ -70,7 +70,7 @@ nav ul{list-style:none;margin:0;padding:0}
 #menu a{display:flex;align-items:center;min-height:48px;padding-inline:.25rem;color:var(--ink);text-decoration:none;font-weight:500;border-bottom:1px solid var(--line)}
 #menu li:last-child a{border-bottom:0}
 #menu a:hover{color:var(--teal)}
-@media (min-width:1020px){
+@media (min-width:1200px){
   .menu-btn{display:none}
   .bar{flex-wrap:nowrap}
   nav{order:2;margin-left:auto}
@@ -192,7 +192,7 @@ header{background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-backdrop-
 .progress i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--teal),var(--amber));transform:scaleX(0);transform-origin:0 50%}
 .brand::before{content:"";width:.8rem;height:.8rem;border-radius:50%;margin-right:.6rem;background:conic-gradient(from 200deg,var(--teal),var(--amber),var(--teal))}
 #menu a[aria-current="true"]{color:var(--teal)}
-@media (min-width:1020px){#menu a[aria-current="true"]{background:var(--tint)}}
+@media (min-width:1200px){#menu a[aria-current="true"]{background:var(--tint)}}
 h2{font-size:clamp(2rem,6vw,3.1rem)}
 h2::after{content:"";display:block;width:3.2rem;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--teal),var(--amber));margin-top:.7rem}
 .alt{background:linear-gradient(180deg,var(--surface),color-mix(in srgb,var(--surface) 55%,var(--bg)))}
@@ -260,6 +260,14 @@ form{box-shadow:0 18px 40px -28px var(--shadow)}
 .contact-list a{font-size:1.1rem}
 footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;justify-content:space-between;align-items:center}
 .totop{font-weight:600}
+
+/* collapsed menu: full-width dropdown under the header */
+#menu{position:absolute;left:0;right:0;top:100%;padding:.25rem max(1.25rem,env(safe-area-inset-left,0px)) .75rem;background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 22px 30px -22px var(--shadow);max-height:calc(100vh - 4.5rem);max-height:calc(100dvh - 4.5rem);overflow-y:auto}
+.brand{white-space:nowrap}
+@media (min-width:1200px){
+  #menu,#menu.open{position:static;padding:0;background:transparent;border:0;box-shadow:none;max-height:none;overflow:visible}
+  #menu a{white-space:nowrap}
+}
 </style>
 </head>
 <body>
@@ -810,6 +818,14 @@ if('IntersectionObserver' in window){
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.removeAttribute('aria-current');});var a=map[e.target.id];if(a)a.setAttribute('aria-current','true');}});},{rootMargin:'-45% 0px -50% 0px'});
   Object.keys(map).forEach(function(id){var t=document.getElementById(id);if(t)io.observe(t);});
 }
+})();
+</script>
+<script>
+(function(){
+var m=document.getElementById('menu'),b=document.getElementById('menuBtn');
+document.addEventListener('click',function(e){
+  if(m.classList.contains('open')&&!m.contains(e.target)&&!b.contains(e.target)){b.click();}
+});
 })();
 </script>
 </body>
